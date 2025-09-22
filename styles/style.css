@@ -1,0 +1,155 @@
+@import url('https://fonts.googleapis.com/css2?family=Krona+One&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+:root {
+    
+    --color-background: #000000;
+    --color-text: #f6f6f6;
+    --color-accent: #22D4FD;
+    --color-header-background: #333333;
+    --color-footer-background: #111111;
+    
+    --fuente-monserrat: 'Montserrat', sans-serif;
+    --fuente-krona: 'Krona One', sans-serif;
+    
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+    background-color: var(--color-background);
+    color: var(--color-text);
+    
+    box-sizing: border-box;
+}
+
+.header {
+    padding: 24px 15%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: var(--color-header-background);
+    border-bottom: 6px solidv var(--color-accent);
+}
+
+.header_menu {
+    font-family: var(--fuente-krona);
+    font-size: 1.5rem;
+    color: var(--color-text);
+    text-decoration: none;
+    margin-right: 32px;
+    cursor: pointer;
+}
+
+.header_menu_link {
+    font-family: var(--fuente-monserrat);
+    font-size: 1.1rem;
+    color: var(--color-text);
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.presentacion {
+    display: flex;
+    align-items: center;
+    padding: 7% 15%;
+    justify-content: space-between;
+    gap : 82px;
+}
+
+.presentacion_contenido {
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+
+}
+
+.presentacion_contenido_titulo {
+    font-size: 2.25rem;
+    font-family: var(--fuente-krona);
+}
+
+.titulo-destacado {
+    color: var(--color-accent);
+}
+
+.presentacion_contenido_texto {
+    font-size: 1.5rem;
+    font-family: var(--fuente-monserrat);
+}
+
+.presentacion_enlaces {
+   display: flex;
+   justify-content: space-between;
+   flex-direction: column;
+   align-items: center;
+   gap: 32px;
+}
+
+.presentacion_enlaces_link {
+    width: 50%;
+    text-align: center;
+    padding: 21.5px 0;
+    border-radius: 8px;
+    font-family: var(--fuente-monserrat);
+    font-size: 1.15rem;
+    color: var(--color-text);
+    font-weight: 600;
+    text-decoration: none;
+    border: 2px solid var(--color-accent);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+}
+
+.presentacion_enlaces_link:hover {
+    background-color: var(--color-accent);
+    ;
+    transition: all 0.3s ease-in-out;
+    text-decoration: none;
+}
+
+.presentacion_imagen {
+    width: 50%;
+    border-radius: 16px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.footer {
+    text-align: center;
+    padding: 24px 0;
+    background-color: var(--color-footer-background);
+    font-family: var(--fuente-monserrat);
+    font-size: 1.3rem;
+    font-weight: 400;
+    color: var(--color-text);
+    border-top: 1px solid var(--color-header-background);
+}
+
+
+@media (max-width: 1000px) {
+
+    .header {
+        padding: 10%;
+    }
+
+    .header_menu {
+        justify-content: center;
+    }
+
+    .presentacion {
+        flex-direction: column-reverse;
+        text-align: auto;
+        padding: 5%;
+    }
+    .presentacion_contenido {
+        width: auto%;
+    }
+
+}
